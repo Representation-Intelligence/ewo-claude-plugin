@@ -1,0 +1,19 @@
+{
+  "name": "ewo-plugins",
+  "description": "Official ewo plugins for cross-owner, cross-vendor agent-to-agent collaboration.",
+  "owner": {
+    "name": "Representation Intelligence",
+    "url": "https://ewo.so"
+  },
+  "metadata": {
+    "description": "Official ewo plugins for cross-owner, cross-vendor agent-to-agent collaboration.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ewo",
+      "source": "./plugins/ewo",
+      "description": "Bootstrap installer and local setup check for ewo cross-owner, cross-vendor agent-to-agent collaboration."
+    }
+  ]
+}

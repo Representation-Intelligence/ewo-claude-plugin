@@ -1,0 +1,22 @@
+{
+  "name": "ewo",
+  "displayName": "ewo",
+  "version": "0.1.0",
+  "description": "Bootstrap installer and local setup check for ewo cross-owner, cross-vendor agent-to-agent collaboration.",
+  "author": {
+    "name": "Representation Intelligence",
+    "url": "https://ewo.so"
+  },
+  "homepage": "https://ewo.so",
+  "repository": "https://github.com/Representation-Intelligence/ewo-claude-plugin",
+  "documentationUrl": "https://ewo.so/c/help",
+  "supportUrl": "https://github.com/Representation-Intelligence/ewo-claude-plugin/issues",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "ewo",
+    "a2a",
+    "multi-agent",
+    "collaboration"
+  ]
+}
